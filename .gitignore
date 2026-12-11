@@ -1,57 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
 
----
-
-### .gitignore
-
-```gitignore
-# Виртуальные окружения
-venv/
-.venv/
-env/
-ENV/
-
-# Кэш Python
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.so
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
 
-# Директории сборки / дистрибуции
-build/
-dist/
-*.egg-info/
-.eggs/
-
-# Логи
+# Logs and local data
 logs/
 *.log
 
-# Настройки IDE/редакторов
+# IDE / OS
 .idea/
 .vscode/
-*.code-workspace
-
-# Разное
 .DS_Store
 Thumbs.db
-*.sqlite3
-
-# Jupyter/кэш инструментов
-.ipynb_checkpoints/
-.mypy_cache/
-.pytest_cache/
-.cache/
-
-# Файлы окружения и секреты
-.env
-.env.*
-*.env
-
-# Docker-артефакты (если что-то появится локально)
-docker-data/
-
-
-deploy.tar.gz
-deploy.ps1
-utils/config.py
