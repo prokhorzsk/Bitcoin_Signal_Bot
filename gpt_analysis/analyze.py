@@ -1,6 +1,6 @@
 from openai import OpenAI, APIError, APIConnectionError, RateLimitError
 import time
-from utils.config import OPENAI_API_KEY
+from utils.config import OPENAI_API_KEY, OPENAI_MODEL
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 
@@ -8,7 +8,7 @@ def analyze_market(prompt: str, retries=3, delay=5):
     for attempt in range(retries):
         try:
             response = client.chat.completions.create(
-                model="gpt-4o-mini",  # можно "gpt-4o" если хочешь побольше модель
+                model=OPENAI_MODEL,
                 messages=[
                     {"role": "system", "content": "Ты профессиональный трейдер и аналитик криптовалют."},
                     {"role": "user", "content": prompt}
