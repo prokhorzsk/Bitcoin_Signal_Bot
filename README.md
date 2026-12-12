@@ -36,8 +36,8 @@ Python 3.11, python-binance, pandas, numpy, `ta`, OpenAI Python SDK, python-tele
 ## Run locally
 
 ```bash
-git clone https://github.com/prokhorzsk/Trading_signal_bot.git
-cd Trading_signal_bot
+git clone https://github.com/prokhorzsk/Bitcoin_Signal_Bot.git
+cd Bitcoin_Signal_Bot
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
